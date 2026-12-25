@@ -38,4 +38,12 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/MaTb3a/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/MaTb3a/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/MaTb3a/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
