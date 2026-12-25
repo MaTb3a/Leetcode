@@ -5,15 +5,18 @@
 #         self.next = next
 class Solution:
     def removeNthFromEnd(self, head: ListNode | None, n: int) -> ListNode | None:
-        fast = head
-        slow = head
-        for i in range(n):
-            fast = fast.next
-        
-        if fast == None:
+        l = 0
+        cur = head
+        while cur:
+            cur= cur.next
+            l+=1
+        l-=n
+        cur = head
+        if not l:
             return head.next
-        while fast.next :
-            fast = fast.next
-            slow = slow.next
-        slow.next = slow.next.next
+        while l>1:
+            cur = cur.next
+            l-=1
+        cur.next = cur.next.next
         return head
+        
