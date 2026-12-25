@@ -19,3 +19,23 @@ My [LeetCode profile](https://leetcode.com/u/MaTb3a/) tracks my submissions. Thi
 The linked C++ files use LeetCode’s `Solution` interface. To try one, open the problem, select C++ and run the corresponding implementation in the editor.
 
 For contest templates and standalone programs, see [Competitive Programming Reference](https://github.com/MaTb3a/CompetitiveProgrammingReference).
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/MaTb3a/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/MaTb3a/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/MaTb3a/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/MaTb3a/Leetcode/tree/master/0672-bulb-switcher-ii) |
+<!---LeetCode Topics End-->
