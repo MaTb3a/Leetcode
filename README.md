@@ -46,4 +46,20 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MaTb3a/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
