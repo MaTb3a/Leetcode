@@ -4,23 +4,19 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def removeNthFromEnd(self, head: Optional[ListNode], n: int) -> Optional[ListNode]:
-       
-        top = head
-        cnt = 0
-        while top:
-            cnt+=1
-            top = top.next
-        
-        if n == cnt:
+    def removeNthFromEnd(self, head: ListNode | None, n: int) -> ListNode | None:
+        l = 0
+        cur = head
+        while cur:
+            cur= cur.next
+            l+=1
+        l-=n
+        cur = head
+        if not l:
             return head.next
-        idx = cnt - n -1
-       
-        top = head
-        while idx > 0:
-            idx-=1
-            top = top.next
-
-        top.next = top.next.next
-        
+        while l>1:
+            cur = cur.next
+            l-=1
+        cur.next = cur.next.next
         return head
+        
