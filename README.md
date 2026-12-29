@@ -42,6 +42,7 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MaTb3a/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/MaTb3a/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Two Pointers
 |  |
 | ------- |
