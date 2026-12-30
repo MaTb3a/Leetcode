@@ -50,10 +50,12 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 ## Array
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MaTb3a/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MaTb3a/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -63,4 +65,12 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/MaTb3a/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MaTb3a/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MaTb3a/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
