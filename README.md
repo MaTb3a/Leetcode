@@ -73,4 +73,8 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MaTb3a/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MaTb3a/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
