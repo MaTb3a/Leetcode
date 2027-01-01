@@ -77,4 +77,12 @@ For contest templates and standalone programs, see [Competitive Programming Refe
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/MaTb3a/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MaTb3a/Leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MaTb3a/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
